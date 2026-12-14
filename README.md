@@ -26,6 +26,14 @@
   <a href="docs/IMPLEMENTATION_REFERENCES.md">References</a>
 </p>
 
+> [!NOTE]
+> **About this fork:** this fork adds a guide and helper scripts for running an
+> **abliterated** (refusal-removed) Gemma 4 26B-A4B checkpoint that you convert and host
+> yourself. See [Running an abliterated Gemma 4 26B-A4B](docs/ABLITERATED_MODELS.md). No
+> model weights are stored here, and the runtime is unchanged. This note and the files in
+> `docs/ABLITERATED_MODELS.md` and `Scripts/abliterated/` are the only changes from upstream
+> [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) (Apache-2.0).
+
 ![TurboFieldfare Mac app with local chat history, LaTeX rendering, and run statistics](docs/assets/turbofieldfare-app.webp)
 
 Memory got expensive. So I gave a 26-billion-parameter model a ~2 GB budget.
